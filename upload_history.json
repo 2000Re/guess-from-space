@@ -380,5 +380,18 @@
     "video_id": "Mophk8aHCXI",
     "privacy": "public",
     "uploaded_at": "2026-11-28T09:07:55+00:00"
+  },
+  {
+    "number": 34,
+    "key": "cairo",
+    "date": "2026-11-29",
+    "title": "[34] What famous place is this, seen from above? 🌍",
+    "answer": "Cairo",
+    "title_style": "above",
+    "ending": "loop_short",
+    "teaser": null,
+    "video_id": "7rbqUtQHSSA",
+    "privacy": "public",
+    "uploaded_at": "2026-11-28T21:07:25+00:00"
   }
 ]

@@ -592,5 +592,23 @@
   ],
   "answer": 1,
   "image": "img/33-krakatoa.jpg"
+ },
+ {
+  "number": 34,
+  "slug": "34-cairo",
+  "video_id": "7rbqUtQHSSA",
+  "uploaded_at": "2026-11-28T21:07:25+00:00",
+  "name": "Cairo",
+  "country": "Egypt",
+  "note": "Historic Cairo is a UNESCO World Heritage Site",
+  "lon": 31.23,
+  "lat": 30.05,
+  "choices": [
+   "Khartoum",
+   "Cairo",
+   "Baghdad"
+  ],
+  "answer": 1,
+  "image": "img/34-cairo.jpg"
  }
 ]
