@@ -214,7 +214,16 @@ def script(place, labels, number=1):
     }
 
 
-def build(place, labels, correct, tts, out, stem="quiz", number=1):
+# 冒頭の帯(2026-11-28〜): 上に暗い帯を敷き、その中に問いを出す版(Wait, That Big? の冒頭に合わせた)。
+# 「視聴を継続」が 25〜39% と、Wait, That Big? の 57〜65% より低かったため、番号を4で割った余りが1・2の回で試す
+HEADER_H = 280
+
+
+def header_due(number):
+    return number % 4 in (1, 2)
+
+
+def build(place, labels, correct, tts, out, stem="quiz", number=1, header=False):
     """動画を out/<stem>.mp4 に書き、(ファイル名, 長さ, frame 関数) を返す。"""
     start_km = place["start"]
     end_km = place.get("end", P.END_KM)
@@ -274,6 +283,14 @@ def build(place, labels, correct, tts, out, stem="quiz", number=1):
     sub = text_layer(wrap(f"{place['country']} · {place['note']}", fsub, 960), fsub, (232, 228, 218, 255))
     credit = text_layer(tiles.ATTRIBUTION_LINES, font(SANS, 23), (230, 230, 230, 235), shadow=255)
     credit.alpha_composite(credit.copy())        # 影を2重にして、明るい地面でも読めるように
+    band = None
+    if header:
+        band = Image.new("RGBA", (W, HEADER_H + 40), (0, 0, 0, 0))
+        bd = ImageDraw.Draw(band)
+        bd.rectangle([0, 0, W, HEADER_H], fill=(10, 14, 24, 238))
+        for k in range(40):                       # 帯の下端をなじませる
+            bd.line([0, HEADER_H + k, W, HEADER_H + k], fill=(10, 14, 24, int(238 * (1 - k / 40) ** 2)))
+    ky, qy = (130, 178) if not header else (70, 120)
 
     def frame(t):
         e = ease((t - zoom[0]) / (zoom[1] - zoom[0]))
@@ -298,12 +315,14 @@ def build(place, labels, correct, tts, out, stem="quiz", number=1):
                 d.ellipse([box[0] - 3, box[1] - 3, box[2] + 3, box[3] + 3], outline=(10, 14, 24, alpha * 2 // 3), width=12)
                 d.ellipse(box, outline=GOLD + (alpha,), width=6)
             img.alpha_composite(ring)
-        img.alpha_composite(kicker, (0, 130))
+        if band is not None:
+            img.alpha_composite(band, (0, 0))
+        img.alpha_composite(kicker, (0, ky))
         oa = ease((t - at["outro"]) / 0.4) * (1 - lp)
         if oa < 1:
-            img.alpha_composite(with_alpha(qmain, 1 - oa), (0, 178))
+            img.alpha_composite(with_alpha(qmain, 1 - oa), (0, qy))
         if oa > 0:
-            img.alpha_composite(with_alpha(qout, oa), (0, 178))
+            img.alpha_composite(with_alpha(qout, oa), (0, qy))
         # 選択肢(最初から)と、読み上げに合わせた弾み
         for k, p in enumerate(pills):
             px, py = int(CHOICE_CX - p.width / 2), CHOICE_YS[k] - p.height // 2
@@ -611,6 +630,9 @@ def main():
                                       "指定すると、投稿用の out/meta.json(タイトル・説明文など)も書き出す")
     ap.add_argument("--place", help="場所を指定する(places.key の名前、例: venice、mount-fuji)")
     ap.add_argument("--tts", choices=["google", "dummy"], default="google")
+    ap.add_argument("--opening", choices=["auto", "header", "plain"], default="auto",
+                    help="冒頭の見せ方。header: 上の暗い帯に問いを出す / plain: 今まで通り。"
+                         "auto: --history があれば番号を4で割った余りが1・2の回は header")
     ap.add_argument("--seed", type=int, help="選び方・選択肢の順番の乱数の種(既定は回の番号)")
     ap.add_argument("--out", default="out")
     args = ap.parse_args()
@@ -641,7 +663,8 @@ def main():
     print(f"#{number} {place['name']} ({place['country']})  choices: {labels}")
 
     stem = f"{number:04d}-{P.key(place)}"
-    video, seconds, _ = build(place, labels, correct, N.make_tts(args.tts), out, stem, number)
+    header = args.opening == "header" or (args.opening == "auto" and args.history and header_due(number))
+    video, seconds, _ = build(place, labels, correct, N.make_tts(args.tts), out, stem, number, header=bool(header))
     print(f"{out / video}  {seconds:.1f}s  tiles: {tiles.stats}")
 
     if args.history:
@@ -653,7 +676,8 @@ def main():
             "site_image": "site.jpg",
             "ending": "loop_short",    # 最後に冒頭の場面へ戻り、ひとことを読み上げない短い版(2026-11-21〜。stats.md で比べる)
             "seconds": round(seconds, 2),
-            "format": "game" if place.get("game") else "place",   # stats.md で、ゲームの舞台の回とふつうの回を比べる
+            "format": "game" if place.get("game") else "place",
+            "category": "header" if header else "plain",   # 冒頭の帯の版か今まで通りか(stats.md で比べる。2026-11-28〜)   # stats.md で、ゲームの舞台の回とふつうの回を比べる
             "teaser": teaser[0] if teaser else None,   # 予告編の回なら通常動画の番号(teaser_plan が二度出さないため)
             **({"game": place["game"]} if place.get("game") else {}),
             "site": site_fields(place, labels, correct),
