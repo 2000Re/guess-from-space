@@ -610,5 +610,23 @@
   ],
   "answer": 1,
   "image": "img/34-cairo.jpg"
+ },
+ {
+  "number": 35,
+  "slug": "35-mount-rainier",
+  "video_id": "nMXc-AKqFjo",
+  "uploaded_at": "2026-11-29T09:07:08+00:00",
+  "name": "Mount Rainier",
+  "country": "United States",
+  "note": "The highest mountain in Washington State",
+  "lon": -121.7603,
+  "lat": 46.8523,
+  "choices": [
+   "Mount Rainier",
+   "Mount Shasta",
+   "Mount Fuji"
+  ],
+  "answer": 0,
+  "image": "img/35-mount-rainier.jpg"
  }
 ]
