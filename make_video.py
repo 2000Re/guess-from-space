@@ -273,7 +273,10 @@ def build(place, labels, correct, tts, out, stem="quiz", number=1, header=False)
     earth = Earth(place["lon"], place["lat"])
     earth.prefetch(start_km, end_km)
     sh = shade()
-    kicker = text_layer([GAME_KICKER if place.get("game") else "GUESS FROM SPACE"], font(SANS_BOLD, 30), GOLD)
+    # 2026-11-29〜 回の番号を出して、毎日続くクイズだと伝える(本人出演型の大きなチャンネルとの差)
+    kicker = text_layer([f"{GAME_KICKER if place.get('game') else 'GUESS FROM SPACE'} · QUIZ #{number}"],
+                        font(SANS_BOLD, 30), GOLD)
+    f_width = font(SANS_BOLD, 34)
     qmain = text_layer([QUESTION], font(SANS_BOLD, 64), WHITE)
     qout = text_layer(["How did you do?"], font(SANS_BOLD, 64), WHITE)
     pills = [pill(lb, CHOICE_W, (16, 18, 22, 220), WHITE, (255, 255, 255, 130)) for lb in labels]
@@ -303,6 +306,7 @@ def build(place, labels, correct, tts, out, stem="quiz", number=1, header=False)
             km = math.exp(math.log(km) + (math.log(start_km) - math.log(km)) * lp)
         img = earth.render(km).convert("RGBA")
         img.alpha_composite(sh)
+        cur_km = km
         r = ease((t - reveal) / 0.3) * (1 - lp)
         if r > 0:      # 答えの印:中心に輪を広げる(別の層に描いて重ねる。直接描くと薄い輪が濃く出る)
             ring = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -317,6 +321,14 @@ def build(place, labels, correct, tts, out, stem="quiz", number=1, header=False)
             img.alpha_composite(ring)
         if band is not None:
             img.alpha_composite(band, (0, 0))
+        # いま映っている写真の幅(毎コマ計算するので、ズーム中も正確)。答えの名前が出たら消す
+        wa = (1 - ease((t - reveal + 0.2) / 0.25)) * (1 - lp) + lp
+        if wa > 0:
+            wtxt = f"↔ {cur_km:.1f} km wide" if cur_km < 10 else f"↔ {cur_km:,.0f} km wide"
+            d = ImageDraw.Draw(img)
+            wy = qy + 104
+            d.text((W / 2, wy + 3), wtxt, font=f_width, fill=(0, 0, 0, int(200 * wa)), anchor="mt")
+            d.text((W / 2, wy), wtxt, font=f_width, fill=GOLD + (int(255 * wa),), anchor="mt")
         img.alpha_composite(kicker, (0, ky))
         oa = ease((t - at["outro"]) / 0.4) * (1 - lp)
         if oa < 1:
