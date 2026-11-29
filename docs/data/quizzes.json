@@ -628,5 +628,23 @@
   ],
   "answer": 0,
   "image": "img/35-mount-rainier.jpg"
+ },
+ {
+  "number": 36,
+  "slug": "36-milford-sound",
+  "video_id": "aWBpL9Ix5YM",
+  "uploaded_at": "2026-11-29T21:08:39+00:00",
+  "name": "Milford Sound",
+  "country": "New Zealand",
+  "note": "Part of Te Wahipounamu, a UNESCO World Heritage Site",
+  "lon": 167.92,
+  "lat": -44.64,
+  "choices": [
+   "Milford Sound",
+   "Geirangerfjord",
+   "Doubtful Sound"
+  ],
+  "answer": 0,
+  "image": "img/36-milford-sound.jpg"
  }
 ]
