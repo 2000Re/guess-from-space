@@ -646,5 +646,23 @@
   ],
   "answer": 0,
   "image": "img/36-milford-sound.jpg"
+ },
+ {
+  "number": 37,
+  "slug": "37-whitehaven-beach",
+  "video_id": "XwHAJP4NhTs",
+  "uploaded_at": "2026-11-30T09:07:40+00:00",
+  "name": "Whitehaven Beach",
+  "country": "Australia",
+  "note": "Famous for the swirling sands of Hill Inlet",
+  "lon": 149.026,
+  "lat": -20.242,
+  "choices": [
+   "Byron Bay",
+   "Jervis Bay",
+   "Whitehaven Beach"
+  ],
+  "answer": 2,
+  "image": "img/37-whitehaven-beach.jpg"
  }
 ]
