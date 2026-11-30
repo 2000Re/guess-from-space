@@ -664,5 +664,23 @@
   ],
   "answer": 2,
   "image": "img/37-whitehaven-beach.jpg"
+ },
+ {
+  "number": 38,
+  "slug": "38-male",
+  "video_id": "BgsmUTPJJRo",
+  "uploaded_at": "2026-11-30T21:31:57+00:00",
+  "name": "Malé",
+  "country": "Maldives",
+  "note": "The capital of the Maldives",
+  "lon": 73.5093,
+  "lat": 4.1755,
+  "choices": [
+   "Malé",
+   "Funafuti",
+   "Majuro"
+  ],
+  "answer": 0,
+  "image": "img/38-male.jpg"
  }
 ]
