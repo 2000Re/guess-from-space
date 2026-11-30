@@ -529,8 +529,8 @@ def build(args):
 
 
 THUMB_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={}"
-PUBLISH_WEEKDAY = 6             # 予約投稿の曜日(月曜が 0)。日曜
-PUBLISH_TIME = (8, 13)             # 予約投稿の時刻(日本時間)。2026-11-28 に 19:13 から朝へ(アメリカ東部の前日の夜 18:13)
+PUBLISH_WEEKDAY = 4             # 予約投稿の曜日(月曜が 0)。金曜
+PUBLISH_TIME = (6, 59)             # 予約投稿の時刻(日本時間)。2026-11-30 から金曜 6:59(Shorts の時刻と合わせた)
 
 
 def scheduled_publish(now=None):
