@@ -247,7 +247,7 @@ Shorts は最後まで見られると頭からくり返される。くり返し�
 - 出典(CC BY 4.0)は動画の右下に常に出し、説明欄にも書く。タイルは Shorts と同じ tile_cache を使い回す
 - サムネイル: `thumbnail.jpg`(a、投稿のときに設定)、`thumbnail_b.jpg`(Where on Earth is this?)、
   `thumbnail_c.jpg`(Can you get 12/12?)。b・c は Actions の Artifacts からダウンロードして「テストと比較」に使う
-- 投稿は `.github/workflows/longform.yml`。毎週木曜 9:59 UTC(18:59 JST)ごろの定期実行(金曜 6:59 JST に予約公開)は、リポジトリ変数
+- 投稿は `.github/workflows/longform.yml`。毎週水曜 9:59 UTC(18:59 JST)ごろの定期実行(金曜 6:59 JST に予約公開)は、リポジトリ変数
   `LONGFORM_AUTO` が `true` のときだけ動く。手動実行の既定は限定公開(unlisted)
 - 投稿すると「Guess From Space Challenge: Full Quizzes」の再生リストに入り、Shorts の説明欄にもいちばん新しい回のリンクが出る
 - 試す: `python longform.py --tts dummy --rounds 3 --out out_long`
@@ -279,8 +279,8 @@ Wait, That Big? と同じ仕組み。
 
 ## 通常動画の予約投稿(2026-11-24〜、`longform.scheduled_publish`)
 
-通常動画は、前日の木曜 18:59 JST ごろに GitHub の定期実行で作って非公開で上げ、金曜 6:59 JST に YouTube が公開する(YouTube Data API の `publishAt`)。
-GitHub の定期実行は数時間遅れることがあるので、公開の12時間前に作っている(経緯: 2026-11-24 に予約投稿を始め、11-26 に作るのを前日に早め、11-28 に公開を 19:13 から朝 8:13 に、11-30 に今の曜日と時刻に変更)。
+通常動画は、前々日の水曜 18:59 JST ごろに GitHub の定期実行で作って非公開で上げ、金曜 6:59 JST に YouTube が公開する(YouTube Data API の `publishAt`)。
+GitHub の定期実行は数時間遅れることがあるので、公開の36時間前に作っている(経緯: 2026-11-24 に予約投稿を始め、11-26 に作るのを前日に早め、11-28 に公開を 19:13 から朝 8:13 に、11-30 に今の曜日と時刻に変更し、作るのを前々日にした)。
 
 - 定期実行が遅れて、公開の時刻の10分前を過ぎていたら、すぐ公開する。日付をまたいで遅れたときも、来週にはせずすぐ公開する
 - 投稿記録(`longform_history.json`)の `publish_at` に公開の時刻が入る。Shorts の説明欄のリンクと予告編の Short は、
