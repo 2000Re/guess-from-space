@@ -102,17 +102,25 @@ def page(title, description, body, depth, canonical, extra_head=""):
 """
 
 
+def choices_question(x):
+    """'Milford Sound, Geirangerfjord or Doubtful Sound?'(3択をそのまま並べる。答えは分からない)。"""
+    c = x.get("choices") or []
+    if len(c) < 2:
+        return "Where on Earth is this?"
+    return f"{', '.join(c[:-1])} or {c[-1]}?"
+
+
 def card(x, prefix, up):
     img = f'<img src="{up}{e(x["image"])}" alt="" loading="lazy">' if x.get("image") else '<span class="noimg"></span>'
     return f"""<a class="card" href="{prefix}{e(x['slug'])}/">
   {img}
   <span class="card-no">Quiz #{x['number']}</span>
-  <span class="card-title">Where on Earth is this?</span>
+  <span class="card-title">{e(choices_question(x))}</span>
 </a>"""
 
 
 def quiz_page(x, prev, nxt):
-    title = f"Where on Earth is this? — {NAME} Quiz #{x['number']}"
+    title = f"{choices_question(x)} — {NAME} Quiz #{x['number']}"
     desc = (f"Satellite geography quiz #{x['number']}: can you name this place from space? "
             f"Choices: {' / '.join(x['choices'])}. Answer and map link inside.")
     choices = "\n".join(
