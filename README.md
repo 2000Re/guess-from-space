@@ -138,9 +138,7 @@ GitHub の `schedule` は数時間遅れるので使わない。cron-job.org か
 - ヘッダー: `Authorization: Bearer <Fine-grained token(このリポジトリの Actions: Read and write だけ)>`、
   `Accept: application/vnd.github+json`
 - 本文: `{"ref":"main","inputs":{"scheduled":"true"}}`
-- 時刻: **15:04 と 18:04(JST)**、取りこぼし用に30分後の 15:34・18:34(cron 式 `04,34 15,18 * * *`、タイムゾーン Asia/Tokyo。
-  2026-11-22 に 12:47・19:47 から変更。先の回が成功していれば、予備の回は posted_today.py が止める)。
-  2026-11-17 に 07:47 から 12:47 に変えた。19時台の回の平均 946回に対して、7時台は 502回だったため(`stats.md`)。
+- 時刻は毎日 **6:04・18:04**(日本時間)と、取りこぼし用に30分後(cron 式 `04,34 6,18 * * *`、タイムゾーン Asia/Tokyo)。4チャンネルの割り振りと経緯は下の「投稿時刻」の表を参照。先の回が成功していれば、予備の回は posted_today.py が止める。
   起動が重なっても `posted_today.py` が1日2本・4時間の間隔を守る
 
 失敗すると Issue(ラベル `post-failure`、トークン失効なら `token-invalid`)が立つ。
@@ -249,7 +247,7 @@ Shorts は最後まで見られると頭からくり返される。くり返し�
 - 出典(CC BY 4.0)は動画の右下に常に出し、説明欄にも書く。タイルは Shorts と同じ tile_cache を使い回す
 - サムネイル: `thumbnail.jpg`(a、投稿のときに設定)、`thumbnail_b.jpg`(Where on Earth is this?)、
   `thumbnail_c.jpg`(Can you get 12/12?)。b・c は Actions の Artifacts からダウンロードして「テストと比較」に使う
-- 投稿は `.github/workflows/longform.yml`。毎週日曜 10:13 UTC(19:13 JST)ごろの定期実行は、リポジトリ変数
+- 投稿は `.github/workflows/longform.yml`。毎週土曜 1:13 UTC(10:13 JST)ごろの定期実行(日曜 8:13 JST に予約公開)は、リポジトリ変数
   `LONGFORM_AUTO` が `true` のときだけ動く。手動実行の既定は限定公開(unlisted)
 - 投稿すると「Guess From Space Challenge: Full Quizzes」の再生リストに入り、Shorts の説明欄にもいちばん新しい回のリンクが出る
 - 試す: `python longform.py --tts dummy --rounds 3 --out out_long`
@@ -281,17 +279,14 @@ Wait, That Big? と同じ仕組み。
 
 ## 通常動画の予約投稿(2026-11-24〜、`longform.scheduled_publish`)
 
-2026-11-26 から、作るのを前日の土曜 10:13 UTC(19:13 JST)ごろに早めた(11/25 の Painted When? #2 は、定期実行が8時間半遅れて予約の20分前にやっと上がったため)。公開は今までどおり当日 19:13 JST。
-
-GitHub の定期実行は数時間遅れることがあるので、通常動画は日曜 1:13 UTC(10:13 JST)ごろに作って非公開で上げ、
-日曜 19:13 JST に YouTube が公開する(YouTube Data API の `publishAt`)。
+通常動画は、前日の土曜 1:13 UTC(10:13 JST)ごろに GitHub の定期実行で作って非公開で上げ、日曜 8:13 JST(アメリカ東部の前日の夜 18:13)に YouTube が公開する(YouTube Data API の `publishAt`)。
+GitHub の定期実行は数時間遅れることがあるので、丸1日近く早めに作っている(経緯: 2026-11-24 に予約投稿を始め、11-26 に作るのを前日に早め、11-28 に公開を 19:13 から朝 8:13 に変更)。
 
 - 定期実行が遅れて、公開の時刻の10分前を過ぎていたら、すぐ公開する。日付をまたいで遅れたときも、来週にはせずすぐ公開する
 - 投稿記録(`longform_history.json`)の `publish_at` に公開の時刻が入る。Shorts の説明欄のリンクと予告編の Short は、
   公開の時刻を過ぎてから(公開前の動画を案内しない)
 - 手動実行は今までどおり、選んだ公開設定ですぐ上げる(予約しない)
 
-通常動画の公開は、2026-11-28 から日曜 8:13 JST(アメリカ東部の前日の夜 18:13)。作るのは前日の土曜 1:13 UTC(10:13 JST)ごろ。
 
 冒頭の帯の比較(2026-11-28〜): 番号を4で割った余りが1・2の回は、上の暗い帯の中に問いを出す(make_video.header_due)。投稿記録の category が header / plain。stats.md の category で比べる。
 
