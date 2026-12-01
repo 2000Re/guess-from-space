@@ -700,5 +700,23 @@
   ],
   "answer": 0,
   "image": "img/39-table-mountain.jpg"
+ },
+ {
+  "number": 40,
+  "slug": "40-canberra",
+  "video_id": "qz_94NPf7NY",
+  "uploaded_at": "2026-12-01T21:32:31+00:00",
+  "name": "Canberra",
+  "country": "Australia",
+  "note": "A planned capital built around a lake",
+  "lon": 149.13,
+  "lat": -35.295,
+  "choices": [
+   "Wellington",
+   "Brasília",
+   "Canberra"
+  ],
+  "answer": 2,
+  "image": "img/40-canberra.jpg"
  }
 ]

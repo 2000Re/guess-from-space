@@ -458,5 +458,18 @@
     "video_id": "jQ4M45jNqzU",
     "privacy": "public",
     "uploaded_at": "2026-12-01T09:32:21+00:00"
+  },
+  {
+    "number": 40,
+    "key": "canberra",
+    "date": "2026-12-02",
+    "title": "[40] This photo is only 6 km wide. Where on Earth is it? 🛰️",
+    "answer": "Canberra",
+    "title_style": "width",
+    "ending": "loop_short",
+    "teaser": null,
+    "video_id": "qz_94NPf7NY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-01T21:32:31+00:00"
   }
 ]
