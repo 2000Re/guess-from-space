@@ -682,5 +682,23 @@
   ],
   "answer": 0,
   "image": "img/38-male.jpg"
+ },
+ {
+  "number": 39,
+  "slug": "39-table-mountain",
+  "video_id": "jQ4M45jNqzU",
+  "uploaded_at": "2026-12-01T09:32:21+00:00",
+  "name": "Table Mountain",
+  "country": "South Africa",
+  "note": "Part of the Cape Floral Region, a UNESCO World Heritage Site",
+  "lon": 18.4038,
+  "lat": -33.9628,
+  "choices": [
+   "Table Mountain",
+   "Sugarloaf Mountain",
+   "Mount Roraima"
+  ],
+  "answer": 0,
+  "image": "img/39-table-mountain.jpg"
  }
 ]
