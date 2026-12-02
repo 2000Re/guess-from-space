@@ -718,5 +718,23 @@
   ],
   "answer": 2,
   "image": "img/40-canberra.jpg"
+ },
+ {
+  "number": 41,
+  "slug": "41-brasilia",
+  "video_id": "A3PFLqkzfo0",
+  "uploaded_at": "2026-12-02T09:40:25+00:00",
+  "name": "Brasília",
+  "country": "Brazil",
+  "note": "A planned capital and UNESCO World Heritage Site",
+  "lon": -47.88,
+  "lat": -15.794,
+  "choices": [
+   "Brasília",
+   "Canberra",
+   "Belo Horizonte"
+  ],
+  "answer": 0,
+  "image": "img/41-brasilia.jpg"
  }
 ]
