@@ -484,5 +484,18 @@
     "video_id": "A3PFLqkzfo0",
     "privacy": "public",
     "uploaded_at": "2026-12-02T09:40:25+00:00"
+  },
+  {
+    "number": 42,
+    "key": "game-paris",
+    "date": "2026-12-03",
+    "title": "[42] This video game place is real. Where on Earth is it? 🎮",
+    "answer": "Paris",
+    "title_style": "game_real",
+    "ending": "loop_short",
+    "teaser": null,
+    "video_id": "gYHz2Tmhnv4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-02T21:32:52+00:00"
   }
 ]

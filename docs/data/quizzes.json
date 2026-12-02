@@ -736,5 +736,23 @@
   ],
   "answer": 0,
   "image": "img/41-brasilia.jpg"
+ },
+ {
+  "number": 42,
+  "slug": "42-paris",
+  "video_id": "gYHz2Tmhnv4",
+  "uploaded_at": "2026-12-02T21:32:52+00:00",
+  "name": "Paris",
+  "country": "France",
+  "note": "The setting of Assassin's Creed Unity (2014)",
+  "lon": 2.347,
+  "lat": 48.854,
+  "choices": [
+   "Paris",
+   "Berlin",
+   "London"
+  ],
+  "answer": 0,
+  "image": "img/42-paris.jpg"
  }
 ]
