@@ -754,5 +754,23 @@
   ],
   "answer": 0,
   "image": "img/42-paris.jpg"
+ },
+ {
+  "number": 43,
+  "slug": "43-mayon-volcano",
+  "video_id": "Nxmf8QCuq0s",
+  "uploaded_at": "2026-12-03T09:31:59+00:00",
+  "name": "Mayon Volcano",
+  "country": "Philippines",
+  "note": "Famous for its near-perfect cone",
+  "lon": 123.685,
+  "lat": 13.257,
+  "choices": [
+   "Mayon Volcano",
+   "Mount Fuji",
+   "Mount Taranaki"
+  ],
+  "answer": 0,
+  "image": "img/43-mayon-volcano.jpg"
  }
 ]
