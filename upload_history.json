@@ -510,5 +510,18 @@
     "video_id": "Nxmf8QCuq0s",
     "privacy": "public",
     "uploaded_at": "2026-12-03T09:31:59+00:00"
+  },
+  {
+    "number": 44,
+    "key": "sydney",
+    "date": "2026-12-04",
+    "title": "[44] Geography pros: where on Earth is this? 🌍",
+    "answer": "Sydney",
+    "title_style": "pros",
+    "ending": "loop_short",
+    "teaser": null,
+    "video_id": "uoFfSXaN4gY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-03T21:32:33+00:00"
   }
 ]

@@ -772,5 +772,23 @@
   ],
   "answer": 0,
   "image": "img/43-mayon-volcano.jpg"
+ },
+ {
+  "number": 44,
+  "slug": "44-sydney",
+  "video_id": "uoFfSXaN4gY",
+  "uploaded_at": "2026-12-03T21:32:33+00:00",
+  "name": "Sydney",
+  "country": "Australia",
+  "note": "Home to the Sydney Opera House, a UNESCO World Heritage Site",
+  "lon": 151.2153,
+  "lat": -33.8568,
+  "choices": [
+   "Sydney",
+   "Auckland",
+   "San Francisco"
+  ],
+  "answer": 0,
+  "image": "img/44-sydney.jpg"
  }
 ]
