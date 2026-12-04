@@ -808,5 +808,23 @@
   ],
   "answer": 1,
   "image": "img/45-cotopaxi.jpg"
+ },
+ {
+  "number": 46,
+  "slug": "46-bay-of-kotor",
+  "video_id": "_VYY_nzBk58",
+  "uploaded_at": "2026-12-04T21:33:15+00:00",
+  "name": "Bay of Kotor",
+  "country": "Montenegro",
+  "note": "A UNESCO World Heritage Site",
+  "lon": 18.69,
+  "lat": 42.45,
+  "choices": [
+   "Geirangerfjord",
+   "Lake Como",
+   "Bay of Kotor"
+  ],
+  "answer": 2,
+  "image": "img/46-bay-of-kotor.jpg"
  }
 ]

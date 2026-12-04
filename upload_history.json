@@ -626,5 +626,20 @@
     "video_id": "aieiLZvP7f0",
     "privacy": "public",
     "uploaded_at": "2026-12-04T09:33:28+00:00"
+  },
+  {
+    "number": 46,
+    "key": "bay-of-kotor",
+    "date": "2026-12-05",
+    "title": "[46] What famous place is this, seen from above? 🌍",
+    "answer": "Bay of Kotor",
+    "title_style": "above",
+    "ending": "loop_short",
+    "format": "place",
+    "category": "header",
+    "teaser": null,
+    "video_id": "_VYY_nzBk58",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T21:33:15+00:00"
   }
 ]
