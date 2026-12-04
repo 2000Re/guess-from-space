@@ -611,5 +611,20 @@
     "uploaded_at": "2026-12-03T21:32:33+00:00",
     "format": "place",
     "category": "plain"
+  },
+  {
+    "number": 45,
+    "key": "cotopaxi",
+    "date": "2026-12-04",
+    "title": "[45] Can you name this place in 5 seconds? 🛰️",
+    "answer": "Cotopaxi",
+    "title_style": "five_seconds",
+    "ending": "loop_short",
+    "format": "place",
+    "category": "header",
+    "teaser": 3,
+    "video_id": "aieiLZvP7f0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T09:33:28+00:00"
   }
 ]

@@ -790,5 +790,23 @@
   ],
   "answer": 0,
   "image": "img/44-sydney.jpg"
+ },
+ {
+  "number": 45,
+  "slug": "45-cotopaxi",
+  "video_id": "aieiLZvP7f0",
+  "uploaded_at": "2026-12-04T09:33:28+00:00",
+  "name": "Cotopaxi",
+  "country": "Ecuador",
+  "note": "One of the highest active volcanoes on Earth",
+  "lon": -78.4378,
+  "lat": -0.681,
+  "choices": [
+   "Mount Fuji",
+   "Cotopaxi",
+   "Chimborazo"
+  ],
+  "answer": 1,
+  "image": "img/45-cotopaxi.jpg"
  }
 ]
