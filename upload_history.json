@@ -656,5 +656,20 @@
     "video_id": "YyeRsb2C8KY",
     "privacy": "public",
     "uploaded_at": "2026-12-05T09:33:18+00:00"
+  },
+  {
+    "number": 48,
+    "key": "phi-phi-islands",
+    "date": "2026-12-06",
+    "title": "[48] Map lovers: can you recognize this place from space? 🌍",
+    "answer": "Phi Phi Islands",
+    "title_style": "map_lovers",
+    "ending": "loop_short",
+    "format": "place",
+    "category": "plain",
+    "teaser": null,
+    "video_id": "2sxmJVDlr5k",
+    "privacy": "public",
+    "uploaded_at": "2026-12-05T21:31:58+00:00"
   }
 ]
