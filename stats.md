@@ -1,59 +1,76 @@
 # 再生数のまとめ
 
-`stats.py` が毎日作り直す(最終更新 2026-12-04 04:38 JST)。比べるのは投稿から約3日目の再生数(古い動画ほど多くなるのをそろえるため)。「最新の平均」は投稿からの日数がそろっていないので参考。
+`stats.py` が毎日作り直す(最終更新 2026-12-05 10:03 JST)。比べるのは投稿から約3日目の再生数(古い動画ほど多くなるのをそろえるため)。「最新の平均」は投稿からの日数がそろっていないので参考。
 
 ## 全体
 
 | 値 | 3日目の本数 | 平均 | 中央値 | 最新の本数 | 最新の平均(参考) | 平均視聴割合(%) |
 |---|---:|---:|---:|---:|---:|---:|
-| すべて | 37 | 481 | 396 | 43 | 525 | 87 |
+| すべて | 40 | 503 | 406 | 46 | 531 | 88 |
 
 ## title_style
 
 | 値 | 3日目の本数 | 平均 | 中央値 | 最新の本数 | 最新の平均(参考) | 平均視聴割合(%) |
 |---|---:|---:|---:|---:|---:|---:|
-| width | 1 | 737 | 737 | 2 | 886 | 69 |
-| space | 2 | 660 | 660 | 3 | 541 | 81 |
-| five_seconds | 2 | 639 | 639 | 2 | 641 | 77 |
+| width | 2 | 870 | 870 | 2 | 871 | 86 |
+| five_seconds | 2 | 639 | 639 | 3 | 521 | 77 |
 | (なし) | 6 | 631 | 483 | 6 | 639 | 88 |
-| famous | 3 | 569 | 615 | 4 | 656 | 81 |
-| map_lovers | 3 | 467 | 280 | 3 | 468 | 73 |
-| game_gamers | 1 | 450 | 450 | 1 | 455 | 87 |
+| famous | 3 | 569 | 615 | 4 | 647 | 81 |
+| space | 3 | 537 | 396 | 3 | 540 | 81 |
+| photo | 3 | 518 | 326 | 3 | 520 | 91 |
+| map_lovers | 3 | 467 | 280 | 3 | 469 | 73 |
+| game_gamers | 1 | 450 | 450 | 1 | 456 | 87 |
 | across | 3 | 430 | 242 | 3 | 432 | 88 |
-| pros | 3 | 428 | 191 | 3 | 426 | 80 |
-| above | 3 | 391 | 317 | 3 | 392 | 102 |
-| classic | 3 | 386 | 415 | 3 | 388 | 75 |
-| game_real | 1 | 367 | 367 | 2 | 606 | 93 |
-| orbit | 2 | 327 | 327 | 3 | 415 | 92 |
+| pros | 3 | 428 | 191 | 4 | 564 | 80 |
+| above | 3 | 391 | 317 | 4 | 380 | 102 |
+| classic | 3 | 386 | 415 | 3 | 389 | 74 |
+| game_real | 1 | 367 | 367 | 2 | 734 | 106 |
+| orbit | 2 | 327 | 327 | 3 | 433 | 85 |
 | zoom | 2 | 324 | 324 | 2 | 328 | 131 |
-| photo | 2 | 268 | 268 | 3 | 519 | 97 |
+
+## format
+
+| 値 | 3日目の本数 | 平均 | 中央値 | 最新の本数 | 最新の平均(参考) | 平均視聴割合(%) |
+|---|---:|---:|---:|---:|---:|---:|
+| place | 38 | 508 | 406 | 43 | 523 | 87 |
+| game | 2 | 408 | 408 | 3 | 641 | 100 |
+
+## category
+
+| 値 | 3日目の本数 | 平均 | 中央値 | 最新の本数 | 最新の平均(参考) | 平均視聴割合(%) |
+|---|---:|---:|---:|---:|---:|---:|
+| plain | 4 | 606 | 623 | 6 | 714 | 79 |
+| None | 34 | 506 | 424 | 34 | 509 | 88 |
+| header | 2 | 237 | 237 | 6 | 472 | 90 |
 
 ## ending
 
 | 値 | 3日目の本数 | 平均 | 中央値 | 最新の本数 | 最新の平均(参考) | 平均視聴割合(%) |
 |---|---:|---:|---:|---:|---:|---:|
-| (なし) | 17 | 671 | 722 | 17 | 674 | 85 |
-| loop_short | 20 | 319 | 261 | 26 | 427 | 89 |
+| (なし) | 17 | 671 | 722 | 17 | 675 | 85 |
+| loop_short | 23 | 378 | 287 | 29 | 447 | 90 |
 
 ## 投稿の時間帯
 
 | 値 | 3日目の本数 | 平均 | 中央値 | 最新の本数 | 最新の平均(参考) | 平均視聴割合(%) |
 |---|---:|---:|---:|---:|---:|---:|
 | 19時台 | 10 | 740 | 710 | 10 | 743 | 79 |
-| 07時台 | 6 | 552 | 483 | 6 | 554 | 100 |
+| 07時台 | 6 | 552 | 483 | 6 | 555 | 100 |
 | 12時台 | 4 | 512 | 476 | 4 | 514 | 87 |
-| 20時台 | 1 | 415 | 415 | 1 | 419 | 73 |
-| 06時台 | 6 | 413 | 374 | 9 | 517 | 87 |
+| 06時台 | 8 | 472 | 374 | 11 | 563 | 93 |
+| 20時台 | 1 | 415 | 415 | 1 | 420 | 73 |
 | 13時台 | 1 | 396 | 396 | 1 | 403 | 75 |
-| 18時台 | 7 | 228 | 210 | 10 | 413 | 93 |
-| 15時台 | 1 | 133 | 133 | 1 | 134 | 84 |
-| 21時台 | 1 | 15 | 15 | 1 | 21 | 67 |
+| 18時台 | 8 | 327 | 226 | 11 | 403 | 89 |
+| 15時台 | 1 | 133 | 133 | 1 | 135 | 84 |
+| 21時台 | 1 | 15 | 15 | 1 | 22 | 67 |
 
 ## 日別の再生と流入元(直近28日、YouTube Analytics。2〜3日遅れ)
 
 | 日付 | 再生(全体) | ショート フィード | 割合 |
 |---|---:|---:|---:|
-| 2026-11-30 | 554 | 533 | 96% |
+| 2026-12-02 | 1468 | 1429 | 97% |
+| 2026-12-01 | 1796 | 1731 | 96% |
+| 2026-11-30 | 551 | 530 | 96% |
 | 2026-11-29 | 467 | 446 | 96% |
 | 2026-11-28 | 616 | 589 | 96% |
 | 2026-11-27 | 483 | 461 | 95% |
@@ -87,14 +104,14 @@
 
 | 国 | 再生 | 上位の中の割合 |
 |---|---:|---:|
-| アメリカ (US) | 8332 | 70% |
-| インドネシア (ID) | 884 | 7% |
-| フィリピン (PH) | 773 | 7% |
-| インド (IN) | 724 | 6% |
-| イギリス (GB) | 472 | 4% |
+| アメリカ (US) | 9982 | 70% |
+| インドネシア (ID) | 1091 | 8% |
+| フィリピン (PH) | 943 | 7% |
+| インド (IN) | 848 | 6% |
+| イギリス (GB) | 539 | 4% |
+| オーストラリア (AU) | 224 | 2% |
 | ドイツ (DE) | 224 | 2% |
-| カナダ (CA) | 182 | 2% |
-| オーストラリア (AU) | 105 | 1% |
+| カナダ (CA) | 182 | 1% |
 | マレーシア (MY) | 81 | 1% |
 | ポーランド (PL) | 56 | 0% |
 
@@ -104,12 +121,12 @@
 |---:|---|---|
 | 5 | Lisbon | アメリカ 74%, インドネシア 10%, インド 6%, スペイン 5%, トルコ 5% |
 | 3 | Cape Cod | アメリカ 59%, インド 18%, インドネシア 13%, フィリピン 9% |
+| 39 | Table Mountain | アメリカ 54%, インドネシア 21%, フィリピン 15%, インド 10% |
 | 9 | Miami Beach | アメリカ 71%, インドネシア 14%, インド 13%, カナダ 3% |
 | 12 | London | アメリカ 34%, インド 21%, インドネシア 19%, フィリピン 16%, イギリス 10% |
-| 8 | Vancouver | アメリカ 76%, フィリピン 24% |
-| 26 | Rio de Janeiro | アメリカ 100% |
+| 42 | Paris |  |
 | 40 | Canberra |  |
-| 39 | Table Mountain |  |
+| 44 | Sydney |  |
 
 ## API の利用枠(Google Cloud の実際の使用量。プロジェクト guess-from-space、太平洋時間の日ごと)
 
@@ -117,58 +134,61 @@ YouTube Data API の1日の枠は、太平洋時間の0時(日本時間の17時�
 
 | 日付 | default | video_insert | 合計 |
 |---|---:|---:|---:|
-| 2026-12-03 | 156 | 2 | 158 |
+| 2026-12-04 | 157 | 2 | 159 |
+| 2026-12-03 | 262 | 3 | 265 |
 | 2026-12-02 | 159 | 2 | 161 |
 | 2026-12-01 | 159 | 2 | 161 |
 | 2026-11-30 | 106 | 2 | 108 |
 | 2026-11-29 | 159 | 2 | 161 |
 | 2026-11-28 | 262 | 3 | 265 |
-| 2026-11-27 | 159 | 2 | 161 |
 
 ## 動画ごと(新しい順)
 
 | # | 答え | 投稿(JST) | 1日目 | 3日目 | 7日目 | 最新 | 高評価 | コメント | 平均視聴割合 | 登録者+ |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| [43](https://youtube.com/shorts/Nxmf8QCuq0s) | Mayon Volcano | 12-03 18:31 |  |  |  | 916 | 5 | 0 |  |  |
-| [42](https://youtube.com/shorts/gYHz2Tmhnv4) | Paris | 12-03 06:32 |  |  |  | 840 | 3 | 0 |  |  |
-| [41](https://youtube.com/shorts/A3PFLqkzfo0) | Brasília | 12-02 18:40 | 588 |  |  | 588 | 2 | 0 |  |  |
-| [40](https://youtube.com/shorts/qz_94NPf7NY) | Canberra | 12-02 06:32 | 1033 |  |  | 1033 | 7 | 0 |  |  |
-| [39](https://youtube.com/shorts/jQ4M45jNqzU) | Table Mountain | 12-01 18:32 | 934 |  |  | 1016 | 2 | 1 |  |  |
-| [38](https://youtube.com/shorts/BgsmUTPJJRo) | Malé | 12-01 06:31 | 292 |  |  | 293 | 2 | 0 | 84% | 0 |
-| [37](https://youtube.com/shorts/XwHAJP4NhTs) | Whitehaven Beach | 11-30 18:07 | 181 | 183 |  | 183 | 1 | 0 | 87% | 0 |
-| [36](https://youtube.com/shorts/aWBpL9Ix5YM) | Milford Sound | 11-30 06:08 | 156 | 162 |  | 162 | 1 | 0 | 69% | 0 |
-| [35](https://youtube.com/shorts/nMXc-AKqFjo) | Mount Rainier | 11-29 18:07 | 237 | 242 |  | 243 | 1 | 0 | 66% | 0 |
-| [34](https://youtube.com/shorts/7rbqUtQHSSA) | Cairo | 11-29 06:07 | 292 | 317 |  | 318 | 2 | 0 | 80% | 0 |
-| [33](https://youtube.com/shorts/Mophk8aHCXI) | Krakatoa | 11-28 18:07 | 288 | 301 |  | 303 | 3 | 0 | 76% | 0 |
-| [32](https://youtube.com/shorts/T640LGxrvio) | Kīlauea | 11-28 06:07 | 191 | 191 |  | 192 | 0 | 0 | 91% | 0 |
-| [31](https://youtube.com/shorts/e6pevx6LTzA) | Sakurajima | 11-27 18:07 | 259 | 287 |  | 289 | 3 | 0 | 100% | 0 |
-| [30](https://youtube.com/shorts/NMB09PVZJjg) | Las Vegas | 11-27 06:08 | 364 | 432 |  | 437 | 4 | 0 | 118% | 0 |
-| [29](https://youtube.com/shorts/OF0dwg8brig) | Mount Teide | 11-26 18:07 | 176 | 187 | 188 | 188 | 0 | 0 | 112% | 0 |
-| [28](https://youtube.com/shorts/9-PwC53H1IU) | Istanbul | 11-26 06:07 | 440 | 450 | 455 | 455 | 1 | 0 | 87% | 0 |
-| [27](https://youtube.com/shorts/sg62Uxx7nqw) | New Orleans | 11-25 18:07 | 206 | 210 | 212 | 213 | 0 | 0 | 91% | 0 |
+| [46](https://youtube.com/shorts/_VYY_nzBk58) | Bay of Kotor | 12-05 06:33 |  |  |  | 339 | 4 | 0 |  |  |
+| [45](https://youtube.com/shorts/aieiLZvP7f0) | Cotopaxi | 12-04 18:33 |  |  |  | 279 | 1 | 0 |  |  |
+| [44](https://youtube.com/shorts/uoFfSXaN4gY) | Sydney | 12-04 06:32 | 975 |  |  | 975 | 7 | 0 |  |  |
+| [43](https://youtube.com/shorts/Nxmf8QCuq0s) | Mayon Volcano | 12-03 18:31 | 878 |  |  | 878 | 3 | 0 |  |  |
+| [42](https://youtube.com/shorts/gYHz2Tmhnv4) | Paris | 12-03 06:32 | 1094 |  |  | 1094 | 5 | 0 | 119% | 0 |
+| [41](https://youtube.com/shorts/A3PFLqkzfo0) | Brasília | 12-02 18:40 | 588 |  |  | 642 | 2 | 0 | 72% | 0 |
+| [40](https://youtube.com/shorts/qz_94NPf7NY) | Canberra | 12-02 06:32 | 1033 | 1004 |  | 1004 | 7 | 0 | 104% | 0 |
+| [39](https://youtube.com/shorts/jQ4M45jNqzU) | Table Mountain | 12-01 18:32 | 934 | 1018 |  | 1018 | 2 | 1 | 78% | 0 |
+| [38](https://youtube.com/shorts/BgsmUTPJJRo) | Malé | 12-01 06:31 | 292 | 291 |  | 291 | 2 | 0 | 84% | 0 |
+| [37](https://youtube.com/shorts/XwHAJP4NhTs) | Whitehaven Beach | 11-30 18:07 | 181 | 183 |  | 184 | 1 | 0 | 86% | 0 |
+| [36](https://youtube.com/shorts/aWBpL9Ix5YM) | Milford Sound | 11-30 06:08 | 156 | 162 |  | 163 | 1 | 0 | 69% | 0 |
+| [35](https://youtube.com/shorts/nMXc-AKqFjo) | Mount Rainier | 11-29 18:07 | 237 | 242 |  | 244 | 1 | 0 | 66% | 0 |
+| [34](https://youtube.com/shorts/7rbqUtQHSSA) | Cairo | 11-29 06:07 | 292 | 317 |  | 319 | 2 | 0 | 80% | 0 |
+| [33](https://youtube.com/shorts/Mophk8aHCXI) | Krakatoa | 11-28 18:07 | 288 | 301 |  | 304 | 3 | 0 | 76% | 0 |
+| [32](https://youtube.com/shorts/T640LGxrvio) | Kīlauea | 11-28 06:07 | 191 | 191 | 193 | 193 | 0 | 0 | 91% | 0 |
+| [31](https://youtube.com/shorts/e6pevx6LTzA) | Sakurajima | 11-27 18:07 | 259 | 287 | 290 | 290 | 3 | 0 | 100% | 0 |
+| [30](https://youtube.com/shorts/NMB09PVZJjg) | Las Vegas | 11-27 06:08 | 364 | 432 | 438 | 438 | 4 | 0 | 118% | 0 |
+| [29](https://youtube.com/shorts/OF0dwg8brig) | Mount Teide | 11-26 18:07 | 176 | 187 | 188 | 189 | 0 | 0 | 112% | 0 |
+| [28](https://youtube.com/shorts/9-PwC53H1IU) | Istanbul | 11-26 06:07 | 440 | 450 | 455 | 456 | 1 | 0 | 87% | 0 |
+| [27](https://youtube.com/shorts/sg62Uxx7nqw) | New Orleans | 11-25 18:07 | 206 | 210 | 212 | 214 | 0 | 0 | 91% | 0 |
 | [26](https://youtube.com/shorts/M7JnULvqegI) | Rio de Janeiro | 11-25 06:07 | 793 | 925 | 925 | 926 | 6 | 0 | 82% | 0 |
-| [25](https://youtube.com/shorts/tlHaCH7mXFU) | Manicouagan Reservoir | 11-24 19:07 | 488 | 561 | 561 | 562 | 1 | 0 | 64% | 2 |
-| [24](https://youtube.com/shorts/hBgirIlkWf4) | Lake Como | 11-24 07:11 | 249 | 280 | 279 | 281 | 1 | 0 | 79% | 0 |
-| [23](https://youtube.com/shorts/2bR0OV9FuKA) | Panama Canal | 11-23 18:07 | 175 | 187 | 188 | 189 | 1 | 0 | 123% | 0 |
-| [22](https://youtube.com/shorts/CGqTOWsN3SU) | Mount Etna | 11-23 15:07 | 114 | 133 | 134 | 134 | 1 | 0 | 84% | 0 |
-| [21](https://youtube.com/shorts/byufVWM5ZGk) | Chicago | 11-22 19:50 | 354 | 367 | 371 | 372 | 3 | 0 | 93% | 0 |
-| [20](https://youtube.com/shorts/N1vZy2bjwmU) | Mount Pinatubo | 11-22 12:50 | 132 | 138 | 139 | 139 | 4 | 0 | 66% | 0 |
-| [19](https://youtube.com/shorts/z3ft32j0J0g) | Stromboli | 11-21 19:50 | 602 | 615 | 616 | 616 | 1 | 0 | 76% | 0 |
-| [18](https://youtube.com/shorts/5xNrv9am_NU) | Cancún | 11-21 12:50 | 216 | 216 | 218 | 218 | 0 | 0 | 144% | 0 |
+| [25](https://youtube.com/shorts/tlHaCH7mXFU) | Manicouagan Reservoir | 11-24 19:07 | 488 | 561 | 561 | 563 | 1 | 0 | 64% | 2 |
+| [24](https://youtube.com/shorts/hBgirIlkWf4) | Lake Como | 11-24 07:11 | 249 | 280 | 279 | 282 | 1 | 0 | 79% | 0 |
+| [23](https://youtube.com/shorts/2bR0OV9FuKA) | Panama Canal | 11-23 18:07 | 175 | 187 | 188 | 190 | 1 | 0 | 123% | 0 |
+| [22](https://youtube.com/shorts/CGqTOWsN3SU) | Mount Etna | 11-23 15:07 | 114 | 133 | 134 | 135 | 1 | 0 | 84% | 0 |
+| [21](https://youtube.com/shorts/byufVWM5ZGk) | Chicago | 11-22 19:50 | 354 | 367 | 371 | 373 | 3 | 0 | 93% | 0 |
+| [20](https://youtube.com/shorts/N1vZy2bjwmU) | Mount Pinatubo | 11-22 12:50 | 132 | 138 | 139 | 140 | 4 | 0 | 66% | 0 |
+| [19](https://youtube.com/shorts/z3ft32j0J0g) | Stromboli | 11-21 19:50 | 602 | 615 | 616 | 617 | 1 | 0 | 76% | 0 |
+| [18](https://youtube.com/shorts/5xNrv9am_NU) | Cancún | 11-21 12:50 | 216 | 216 | 218 | 219 | 0 | 0 | 144% | 0 |
 | [17](https://youtube.com/shorts/D9sqjMrVugg) | Paris | 11-20 19:51 | 411 | 467 | 468 | 468 | 5 | 0 | 72% | 0 |
 | [16](https://youtube.com/shorts/eXQABCGbTLw) | Valletta | 11-20 12:52 | 750 | 737 | 738 | 738 | 4 | 1 | 69% | 0 |
 | [15](https://youtube.com/shorts/6NzH3-lVnQw) | The World Islands | 11-19 19:54 | 276 | 326 | 328 | 328 | 4 | 0 | 104% | 0 |
 | [14](https://youtube.com/shorts/G5s8hVq_DpY) | Stockholm | 11-19 13:04 | 394 | 396 | 400 | 403 | 1 | 0 | 75% | 0 |
-| [13](https://youtube.com/shorts/fiZTzsE0NlE) | Lake Taupo | 11-18 20:02 | 353 | 415 | 419 | 419 | 4 | 0 | 73% | 0 |
+| [13](https://youtube.com/shorts/fiZTzsE0NlE) | Lake Taupo | 11-18 20:02 | 353 | 415 | 419 | 420 | 4 | 0 | 73% | 0 |
 | [12](https://youtube.com/shorts/CfbN3QS-ZpA) | London | 11-18 12:57 | 963 | 958 | 961 | 961 | 7 | 0 | 70% | 1 |
 | [11](https://youtube.com/shorts/gUwVLgNn0QE) | San Francisco | 11-17 19:50 | 760 | 860 | 862 | 863 | 8 | 0 | 76% | 1 |
 | [10](https://youtube.com/shorts/O8BFDoSR5Ak) | Copenhagen | 11-17 07:52 | 722 | 722 | 724 | 725 | 4 | 0 | 142% | 1 |
-| [9](https://youtube.com/shorts/L3yeKWYTnR4) | Miami Beach | 11-16 19:50 | 910 | 977 | 978 | 979 | 12 | 2 | 77% | 0 |
+| [9](https://youtube.com/shorts/L3yeKWYTnR4) | Miami Beach | 11-16 19:50 | 910 | 977 | 978 | 980 | 12 | 2 | 77% | 0 |
 | [8](https://youtube.com/shorts/wUQrcldNysI) | Vancouver | 11-16 07:50 | 813 | 955 | 943 | 946 | 9 | 0 | 82% | 0 |
-| [7](https://youtube.com/shorts/47QAQ1mAxsc) | Santorini | 11-15 19:49 | 753 | 805 | 799 | 802 | 4 | 0 | 67% | 0 |
-| [6](https://youtube.com/shorts/npkO3GPVzz4) | Palm Jumeirah | 11-15 07:51 | 506 | 512 | 516 | 521 | 3 | 0 | 72% | 1 |
+| [7](https://youtube.com/shorts/47QAQ1mAxsc) | Santorini | 11-15 19:49 | 753 | 805 | 799 | 803 | 4 | 0 | 67% | 0 |
+| [6](https://youtube.com/shorts/npkO3GPVzz4) | Palm Jumeirah | 11-15 07:51 | 506 | 512 | 516 | 522 | 3 | 0 | 72% | 1 |
 | [5](https://youtube.com/shorts/4V4JJ9rAFfs) | Lisbon | 11-14 19:50 | 1089 | 1225 | 1226 | 1234 | 7 | 0 | 93% | 0 |
-| [4](https://youtube.com/shorts/rctyQg0LibA) | Lake Atitlán | 11-14 07:50 | 216 | 454 | 457 | 461 | 5 | 0 | 71% | 0 |
+| [4](https://youtube.com/shorts/rctyQg0LibA) | Lake Atitlán | 11-14 07:50 | 216 | 454 | 457 | 462 | 5 | 0 | 71% | 0 |
 | [3](https://youtube.com/shorts/gVRSowdMoOo) | Cape Cod | 11-13 19:50 | 1096 | 1194 | 1193 | 1203 | 12 | 0 | 72% | 1 |
-| [2](https://youtube.com/shorts/b3xgI6RyH4g) | Mount Kilimanjaro | 11-13 07:50 | 381 | 387 | 389 | 392 | 2 | 0 | 156% | 0 |
-| [1](https://youtube.com/shorts/18cfQg4Jl6A) | Great Blue Hole | 11-12 21:30 |  | 15 | 17 | 21 | 0 | 0 | 67% | 0 |
+| [2](https://youtube.com/shorts/b3xgI6RyH4g) | Mount Kilimanjaro | 11-13 07:50 | 381 | 387 | 389 | 393 | 2 | 0 | 156% | 0 |
+| [1](https://youtube.com/shorts/18cfQg4Jl6A) | Great Blue Hole | 11-12 21:30 |  | 15 | 17 | 22 | 0 | 0 | 67% | 0 |
