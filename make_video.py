@@ -219,8 +219,11 @@ def script(place, labels, number=1):
 HEADER_H = 280
 
 
+HEADER_TEST = False    # 2026-12-05 に比べるのをやめた(帯ありの回が帯なしより伸びなかった)。--opening header で作ることはできる
+
+
 def header_due(number):
-    return number % 4 in (1, 2)
+    return HEADER_TEST and number % 4 in (1, 2)
 
 
 def build(place, labels, correct, tts, out, stem="quiz", number=1, header=False):
@@ -519,12 +522,15 @@ def latest_long():
 
 OVERLAY = None          # (img, t, end) -> img。予告編の回で、各コマに重ねる
 TEASER_DAYS = 3         # 通常動画を投稿してからこの日数のうちに、予告編の Short を1本出す
+TEASER_ENABLED = False  # 2026-12-05 に通常動画の定期投稿をやめたので、予告編も出さない
 
 
 def teaser_plan(history, now=None):
     """(通常動画の番号, URL, 場所の key, 何問目, 問題の数) か None。
     いちばん新しい通常動画を投稿してから TEASER_DAYS 日以内で、まだ予告編を出していなければ、その動画の場所から
     1か所(最初の2問と、Shorts に出した場所は避ける)を選ぶ。Shorts と同じ形で答えまで見せ、最後に通常動画へ誘う。"""
+    if not TEASER_ENABLED:
+        return None
     now = now or datetime.now(timezone.utc)
     try:
         hist = json.loads((HERE / "longform_history.json").read_text() or "[]")
