@@ -207,7 +207,7 @@ def script(place, labels, number=1):
     return {
         "q": vary(number, "q", game),
         "c0": f"Is it {labels[0]}?", "c1": f"{labels[1]}?", "c2": f"Or {labels[2]}?",
-        "lock": vary(number, "lock"),
+        "lock": ("Comment A, B, or C before the answer!" if place.get("_abc") else vary(number, "lock")),
         "ans": f"It's {P.spoken_name(place)}, {P.where(place)}!",
         # ひとこと(note)は読み上げず、画面に出すだけ(2026-11-21〜。答えのあとに離れる人が多かったので短くした)
         "outro": place.get("_teaser", {}).get("outro") or vary(number, "outro", game),
@@ -224,6 +224,15 @@ HEADER_TEST = False    # 2026-12-05 に比べるのをやめた(帯ありの回�
 
 def header_due(number):
     return HEADER_TEST and number % 4 in (1, 2)
+
+
+# 参加したくなる仕掛け(12/5 の議題6、案1): 選択肢に A・B・C を付け、「答えの前に A・B・C でコメントして」と言う。
+# GFS の様子見が終わってから True にする。True のときは奇数の回だけ(偶数の回と比べる。投稿記録の category が abc / plain)
+ABC_TEST = False
+
+
+def abc_due(number):
+    return ABC_TEST and number % 2 == 1
 
 
 def build(place, labels, correct, tts, out, stem="quiz", number=1, header=False):
@@ -282,8 +291,9 @@ def build(place, labels, correct, tts, out, stem="quiz", number=1, header=False)
     f_width = font(SANS_BOLD, 34)
     qmain = text_layer([QUESTION], font(SANS_BOLD, 64), WHITE)
     qout = text_layer(["How did you do?"], font(SANS_BOLD, 64), WHITE)
-    pills = [pill(lb, CHOICE_W, (16, 18, 22, 220), WHITE, (255, 255, 255, 130)) for lb in labels]
-    right = pill(labels[correct], CHOICE_W, GOLD + (255,), (25, 20, 10), None)
+    shown = [f"{'ABC'[k]}  {lb}" for k, lb in enumerate(labels)] if place.get("_abc") else labels
+    pills = [pill(lb, CHOICE_W, (16, 18, 22, 220), WHITE, (255, 255, 255, 130)) for lb in shown]
+    right = pill(shown[correct], CHOICE_W, GOLD + (255,), (25, 20, 10), None)
     title = text_layer([place["name"]], fit_font(place["name"], SERIF_IT, 66, 980), WHITE)
     fsub = font(SANS, 32)
     sub = text_layer(wrap(f"{place['country']} · {place['note']}", fsub, 960), fsub, (232, 228, 218, 255))
@@ -578,6 +588,8 @@ def youtube_meta(place, labels, correct, number):
     game = place.get("game")
     lead = ("A real place from a famous video game, seen from space. Can you name it before the reveal? 🎮"
             if game else LEADS[number % len(LEADS)])
+    if place.get("_abc"):
+        lead = "Comment A, B, or C before the reveal! Then check if you were right. 🛰️"
     tz = place.get("_teaser")
     lines = [
         *([f"▶️ This is place {tz['round']} of Guess From Space Challenge #{tz['long']}. "
@@ -648,6 +660,7 @@ def main():
                                       "指定すると、投稿用の out/meta.json(タイトル・説明文など)も書き出す")
     ap.add_argument("--place", help="場所を指定する(places.key の名前、例: venice、mount-fuji)")
     ap.add_argument("--tts", choices=["google", "dummy"], default="google")
+    ap.add_argument("--abc", action="store_true", help="選択肢に A・B・C を付け、コメントで答えてもらう版で作る(試し)")
     ap.add_argument("--opening", choices=["auto", "header", "plain"], default="auto",
                     help="冒頭の見せ方。header: 上の暗い帯に問いを出す / plain: 今まで通り。"
                          "auto: --history があれば番号を4で割った余りが1・2の回は header")
@@ -682,6 +695,7 @@ def main():
 
     stem = f"{number:04d}-{P.key(place)}"
     header = args.opening == "header" or (args.opening == "auto" and args.history and header_due(number))
+    place["_abc"] = args.abc or bool(args.history and abc_due(number))
     video, seconds, _ = build(place, labels, correct, N.make_tts(args.tts), out, stem, number, header=bool(header))
     print(f"{out / video}  {seconds:.1f}s  tiles: {tiles.stats}")
 
@@ -695,7 +709,7 @@ def main():
             "ending": "loop_short",    # 最後に冒頭の場面へ戻り、ひとことを読み上げない短い版(2026-11-21〜。stats.md で比べる)
             "seconds": round(seconds, 2),
             "format": "game" if place.get("game") else "place",
-            "category": "header" if header else "plain",   # 冒頭の帯の版か今まで通りか(stats.md で比べる。2026-11-28〜)   # stats.md で、ゲームの舞台の回とふつうの回を比べる
+            "category": "abc" if place.get("_abc") else ("header" if header else "plain"),   # 冒頭の帯の版か今まで通りか(stats.md で比べる。2026-11-28〜)   # stats.md で、ゲームの舞台の回とふつうの回を比べる
             "teaser": teaser[0] if teaser else None,   # 予告編の回なら通常動画の番号(teaser_plan が二度出さないため)
             **({"game": place["game"]} if place.get("game") else {}),
             "site": site_fields(place, labels, correct),

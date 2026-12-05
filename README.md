@@ -310,3 +310,9 @@ GitHub の定期実行は数時間遅れることがあるので、公開の36�
 - 距離は都市から都市へまっすぐ測った距離の合計。「along our route」と言い、川の長さとは言わない(説明欄にも書く)
 - 写真は Shorts と同じ Sentinel-2 cloudless 2016。タイルが320枚を超えないよう、ルートの長さに合わせてズームを下げる(ナイルはズーム9で約190枚)
 - 投稿記録の `journey` に川の key。試す: `python longform.py --history longform_history.json --tts dummy --out out_long`(`--quiz` で前のクイズ)
+
+## 参加したくなる仕掛け: A・B・C でコメント(12/5 の議題6、`make_video.ABC_TEST`、今はオフ)
+
+選択肢に A・B・C を付け、「Comment A, B, or C before the answer!」と読み上げ、説明欄の最初も「Comment A, B, or C before the reveal!」にする。
+GFS の様子見(12/1 からの回復)が終わってから `ABC_TEST = True` にする。オンのときは奇数の回だけ(偶数の回と比べる。投稿記録の
+`category` が `abc` / `plain`)。試す: `python make_video.py --place venice --tts dummy --abc --out /tmp/x`
