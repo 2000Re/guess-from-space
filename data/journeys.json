@@ -1,0 +1,365 @@
+{
+ "source": "Natural Earth 1:10m Populated Places (public domain), https://github.com/nvkelso/natural-earth-vector",
+ "journeys": [
+  {
+   "key": "nile",
+   "river": "Nile",
+   "stops": [
+    {
+     "name": "Aswan",
+     "country": "Egypt",
+     "lat": 24.0875,
+     "lon": 32.8989
+    },
+    {
+     "name": "Luxor",
+     "country": "Egypt",
+     "lat": 25.7,
+     "lon": 32.65
+    },
+    {
+     "name": "Qena",
+     "country": "Egypt",
+     "lat": 26.1505,
+     "lon": 32.72
+    },
+    {
+     "name": "Asyut",
+     "country": "Egypt",
+     "lat": 27.19,
+     "lon": 31.1799
+    },
+    {
+     "name": "Cairo",
+     "country": "Egypt",
+     "lat": 30.0519,
+     "lon": 31.248
+    }
+   ]
+  },
+  {
+   "key": "rhine",
+   "river": "Rhine",
+   "stops": [
+    {
+     "name": "Basel",
+     "country": "Switzerland",
+     "lat": 47.5804,
+     "lon": 7.59
+    },
+    {
+     "name": "Strasbourg",
+     "country": "France",
+     "lat": 48.58,
+     "lon": 7.75
+    },
+    {
+     "name": "Mannheim",
+     "country": "Germany",
+     "lat": 49.5004,
+     "lon": 8.47
+    },
+    {
+     "name": "Mainz",
+     "country": "Germany",
+     "lat": 49.9825,
+     "lon": 8.2732
+    },
+    {
+     "name": "Koblenz",
+     "country": "Germany",
+     "lat": 50.3505,
+     "lon": 7.6
+    },
+    {
+     "name": "Cologne",
+     "country": "Germany",
+     "lat": 50.932,
+     "lon": 6.9481
+    },
+    {
+     "name": "Duisburg",
+     "country": "Germany",
+     "lat": 51.43,
+     "lon": 6.75
+    },
+    {
+     "name": "Rotterdam",
+     "country": "Netherlands",
+     "lat": 51.9219,
+     "lon": 4.478
+    }
+   ]
+  },
+  {
+   "key": "danube",
+   "river": "Danube",
+   "stops": [
+    {
+     "name": "Regensburg",
+     "country": "Germany",
+     "lat": 49.0204,
+     "lon": 12.12
+    },
+    {
+     "name": "Linz",
+     "country": "Austria",
+     "lat": 48.3192,
+     "lon": 14.2888
+    },
+    {
+     "name": "Vienna",
+     "country": "Austria",
+     "lat": 48.202,
+     "lon": 16.3647
+    },
+    {
+     "name": "Bratislava",
+     "country": "Slovakia",
+     "lat": 48.15,
+     "lon": 17.117
+    },
+    {
+     "name": "Budapest",
+     "country": "Hungary",
+     "lat": 47.502,
+     "lon": 19.0814
+    },
+    {
+     "name": "Novi Sad",
+     "country": "Serbia",
+     "lat": 45.2504,
+     "lon": 19.8499
+    },
+    {
+     "name": "Belgrade",
+     "country": "Serbia",
+     "lat": 44.8206,
+     "lon": 20.466
+    }
+   ]
+  },
+  {
+   "key": "mississippi",
+   "river": "Mississippi",
+   "stops": [
+    {
+     "name": "Minneapolis",
+     "country": "United States of America",
+     "lat": 44.9819,
+     "lon": -93.2537
+    },
+    {
+     "name": "St. Louis",
+     "country": "United States of America",
+     "lat": 38.637,
+     "lon": -90.2419
+    },
+    {
+     "name": "Memphis",
+     "country": "United States of America",
+     "lat": 35.1219,
+     "lon": -90.0019
+    },
+    {
+     "name": "Vicksburg",
+     "country": "United States of America",
+     "lat": 32.3525,
+     "lon": -90.8777
+    },
+    {
+     "name": "Baton Rouge",
+     "country": "United States of America",
+     "lat": 30.4579,
+     "lon": -91.1402
+    },
+    {
+     "name": "New Orleans",
+     "country": "United States of America",
+     "lat": 29.9969,
+     "lon": -90.0419
+    }
+   ]
+  },
+  {
+   "key": "yangtze",
+   "river": "Yangtze",
+   "stops": [
+    {
+     "name": "Chongqing",
+     "country": "China",
+     "lat": 29.5669,
+     "lon": 106.593
+    },
+    {
+     "name": "Yichang",
+     "country": "China",
+     "lat": 30.7019,
+     "lon": 111.2781
+    },
+    {
+     "name": "Wuhan",
+     "country": "China",
+     "lat": 30.582,
+     "lon": 114.2681
+    },
+    {
+     "name": "Nanjing",
+     "country": "China",
+     "lat": 32.052,
+     "lon": 118.778
+    },
+    {
+     "name": "Shanghai",
+     "country": "China",
+     "lat": 31.2184,
+     "lon": 121.4346
+    }
+   ]
+  },
+  {
+   "key": "volga",
+   "river": "Volga",
+   "stops": [
+    {
+     "name": "Nizhny Novgorod",
+     "country": "Russia",
+     "lat": 56.335,
+     "lon": 43.9981
+    },
+    {
+     "name": "Kazan",
+     "country": "Russia",
+     "lat": 55.7519,
+     "lon": 49.1244
+    },
+    {
+     "name": "Samara",
+     "country": "Russia",
+     "lat": 53.197,
+     "lon": 50.1493
+    },
+    {
+     "name": "Saratov",
+     "country": "Russia",
+     "lat": 51.5819,
+     "lon": 46.0281
+    },
+    {
+     "name": "Volgograd",
+     "country": "Russia",
+     "lat": 48.712,
+     "lon": 44.498
+    },
+    {
+     "name": "Astrakhan",
+     "country": "Russia",
+     "lat": 46.3487,
+     "lon": 48.055
+    }
+   ]
+  },
+  {
+   "key": "ganges",
+   "river": "Ganges",
+   "stops": [
+    {
+     "name": "Allahabad",
+     "country": "India",
+     "lat": 25.4569,
+     "lon": 81.8381
+    },
+    {
+     "name": "Varanasi",
+     "country": "India",
+     "lat": 25.3319,
+     "lon": 82.9981
+    },
+    {
+     "name": "Patna",
+     "country": "India",
+     "lat": 25.6269,
+     "lon": 85.1281
+    },
+    {
+     "name": "Bhagalpur",
+     "country": "India",
+     "lat": 25.23,
+     "lon": 86.98
+    }
+   ]
+  },
+  {
+   "key": "elbe",
+   "river": "Elbe",
+   "stops": [
+    {
+     "name": "Dresden",
+     "country": "Germany",
+     "lat": 51.05,
+     "lon": 13.75
+    },
+    {
+     "name": "Magdeburg",
+     "country": "Germany",
+     "lat": 52.1304,
+     "lon": 11.62
+    },
+    {
+     "name": "Hamburg",
+     "country": "Germany",
+     "lat": 53.552,
+     "lon": 9.9981
+    }
+   ]
+  },
+  {
+   "key": "mekong",
+   "river": "Mekong",
+   "stops": [
+    {
+     "name": "Vientiane",
+     "country": "Laos",
+     "lat": 17.9667,
+     "lon": 102.6
+    },
+    {
+     "name": "Phnom Penh",
+     "country": "Cambodia",
+     "lat": 11.552,
+     "lon": 104.9147
+    },
+    {
+     "name": "Can Tho",
+     "country": "Vietnam",
+     "lat": 10.05,
+     "lon": 105.77
+    }
+   ]
+  },
+  {
+   "key": "seine",
+   "river": "Seine",
+   "stops": [
+    {
+     "name": "Paris",
+     "country": "France",
+     "lat": 48.8686,
+     "lon": 2.3314
+    },
+    {
+     "name": "Rouen",
+     "country": "France",
+     "lat": 49.4304,
+     "lon": 1.08
+    },
+    {
+     "name": "Le Havre",
+     "country": "France",
+     "lat": 49.505,
+     "lon": 0.105
+    }
+   ]
+  }
+ ]
+}
