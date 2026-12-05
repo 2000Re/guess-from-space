@@ -228,7 +228,7 @@ def header_due(number):
 
 # 参加したくなる仕掛け(12/5 の議題6、案1): 選択肢に A・B・C を付け、「答えの前に A・B・C でコメントして」と言う。
 # GFS の様子見が終わってから True にする。True のときは奇数の回だけ(偶数の回と比べる。投稿記録の category が abc / plain)
-ABC_TEST = False
+ABC_TEST = True
 
 
 def abc_due(number):

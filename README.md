@@ -316,3 +316,8 @@ GitHub の定期実行は数時間遅れることがあるので、公開の36�
 選択肢に A・B・C を付け、「Comment A, B, or C before the answer!」と読み上げ、説明欄の最初も「Comment A, B, or C before the reveal!」にする。
 GFS の様子見(12/1 からの回復)が終わってから `ABC_TEST = True` にする。オンのときは奇数の回だけ(偶数の回と比べる。投稿記録の
 `category` が `abc` / `plain`)。試す: `python make_video.py --place venice --tts dummy --abc --out /tmp/x`
+
+## 2026-12-05: 「1チャンネル1つずつ」の決まりをやめ、12/5 に作った仕組みをすべてオンにした
+
+ユーザーの依頼。結果は 12/19 の確認で、オンにした日(12/5)の前後で比べる(どれが効いたかは切り分けにくい前提)。
+Shorts のサムネイル(`youtube_upload.SHORTS_THUMBNAIL = True`)もオン。
