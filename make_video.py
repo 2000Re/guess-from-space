@@ -470,6 +470,7 @@ def _yt(s):
 
 # 題名の型。番号順に回す。どの型だったかは upload_history.json の title_style に残り、stats.md で比べる。
 # 地域名(in Europe など)は、外れの選択肢が別の地域だと答えが絞れてしまうので入れない
+# 2026-12-05: 3日目の再生数が中央値の 0.51 倍だった「Geography pros: …」(pros)と 0.70 倍だった「…seen from above?」(above)を外した
 TITLES = [
     ("classic", "Where on Earth is this? 🌍 Satellite Quiz"),
     ("space", "Can you name this place from space? 🛰️"),
@@ -478,9 +479,7 @@ TITLES = [
     ("orbit", "Seen from orbit: can you tell where this is? 🛰️"),
     ("zoom", "Zoom out and guess the place 🌍"),
     ("famous", "A famous place seen from space. Can you name it? 🛰️"),
-    ("pros", "Geography pros: where on Earth is this? 🌍"),
     ("five_seconds", "Can you name this place in 5 seconds? 🛰️"),
-    ("above", "What famous place is this, seen from above? 🌍"),
     ("across", "Just {km} km across. Can you guess this place? 🛰️"),
     ("map_lovers", "Map lovers: can you recognize this place from space? 🌍"),
 ]
@@ -495,7 +494,7 @@ GAME_TITLES = [
 
 
 def video_title(number, place=None):
-    """(題名, 型)。答えは書かない。番号順に回すので、毎回ちがう題名になる(12本で一周)。
+    """(題名, 型)。答えは書かない。番号順に回すので、毎回ちがう題名になる(10本で一周)。
     {km} は冒頭の写真の幅(places.py の start)。答えの手がかりにはならない。"""
     if place and place.get("game"):
         style, title = GAME_TITLES[(number // GAME_EVERY) % len(GAME_TITLES)]
