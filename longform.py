@@ -473,7 +473,13 @@ def description(number, rounds, starts, total):
     return "\n".join(lines)
 
 
+LONG_FORMAT = "journey"     # 2026-12-05〜 クイズ(quiz)をやめて「〇〇川を宇宙からたどる」(journey_long.py)
+
+
 def build(args):
+    if LONG_FORMAT == "journey" and not getattr(args, "quiz", False):
+        import journey_long
+        return journey_long.build(args, sys.modules[__name__])
     global CREDIT
     CREDIT = text(tiles.ATTRIBUTION_LINES, 20, (210, 215, 225, 235), bold=False, width=AW, shadow=255, spacing=1.1)
     CREDIT.alpha_composite(CREDIT.copy())
@@ -576,7 +582,8 @@ def upload(args):
             detail = e.read().decode(errors="replace")[:300] if hasattr(e, "read") else str(e)
             print(f"警告: サムネイルを設定できませんでした(YouTube Studio で設定してください): {detail}", file=sys.stderr)
     history.append({
-        "number": meta["number"], "keys": meta["keys"], "date": meta["date"], "title": meta["title"],
+        "number": meta["number"], "keys": meta["keys"], "journey": meta.get("journey"), "date": meta["date"],
+        "title": meta["title"],
         "seconds": meta["seconds"], "video_id": vid, "privacy": privacy, "publish_at": publish_at,
         "uploaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     })
@@ -589,6 +596,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--history", default=str(HISTORY), help="通常動画の投稿記録")
     ap.add_argument("--tts", choices=["google", "dummy"], default="google")
+    ap.add_argument("--quiz", action="store_true", help="12問のクイズ(Guess From Space Challenge)で作る(2026-12-05 まで)")
     ap.add_argument("--rounds", type=int, help=f"問題の数(既定 {ROUNDS}。試しに少なくするとき)")
     ap.add_argument("--seed", help="場所選びの乱数の種に足す文字(試し用)")
     ap.add_argument("--out", default="out_long")
