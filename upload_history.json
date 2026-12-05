@@ -641,5 +641,20 @@
     "video_id": "_VYY_nzBk58",
     "privacy": "public",
     "uploaded_at": "2026-12-04T21:33:15+00:00"
+  },
+  {
+    "number": 47,
+    "key": "kansai-airport",
+    "date": "2026-12-05",
+    "title": "[47] Just 5 km across. Can you guess this place? 🛰️",
+    "answer": "Kansai Airport",
+    "title_style": "across",
+    "ending": "loop_short",
+    "format": "place",
+    "category": "abc",
+    "teaser": null,
+    "video_id": "YyeRsb2C8KY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-05T09:33:18+00:00"
   }
 ]

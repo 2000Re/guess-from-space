@@ -826,5 +826,23 @@
   ],
   "answer": 2,
   "image": "img/46-bay-of-kotor.jpg"
+ },
+ {
+  "number": 47,
+  "slug": "47-kansai-airport",
+  "video_id": "YyeRsb2C8KY",
+  "uploaded_at": "2026-12-05T09:33:18+00:00",
+  "name": "Kansai Airport",
+  "country": "Japan",
+  "note": "An airport built on an artificial island",
+  "lon": 135.23,
+  "lat": 34.435,
+  "choices": [
+   "Kansai Airport",
+   "Chubu Centrair Airport",
+   "Hong Kong Airport"
+  ],
+  "answer": 0,
+  "image": "img/47-kansai-airport.jpg"
  }
 ]
