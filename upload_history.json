@@ -686,5 +686,20 @@
     "video_id": "b_zljg6RZCE",
     "privacy": "public",
     "uploaded_at": "2026-12-06T03:32:45+00:00"
+  },
+  {
+    "number": 50,
+    "key": "the-eye-of-the-sahara",
+    "date": "2026-12-07",
+    "title": "[50] Map lovers: can you recognize this place from space? 🌍",
+    "answer": "The Eye of the Sahara",
+    "title_style": "map_lovers",
+    "ending": "loop_short",
+    "format": "place",
+    "category": "plain",
+    "teaser": null,
+    "video_id": "DONObAJmkCI",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T21:31:47+00:00"
   }
 ]

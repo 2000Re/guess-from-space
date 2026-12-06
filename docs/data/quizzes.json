@@ -880,5 +880,23 @@
   ],
   "answer": 0,
   "image": "img/49-manhattan.jpg"
+ },
+ {
+  "number": 50,
+  "slug": "50-the-eye-of-the-sahara",
+  "video_id": "DONObAJmkCI",
+  "uploaded_at": "2026-12-06T21:31:47+00:00",
+  "name": "The Eye of the Sahara",
+  "country": "Mauritania",
+  "note": "A giant ring-shaped rock formation",
+  "lon": -11.401,
+  "lat": 21.124,
+  "choices": [
+   "The Eye of the Sahara",
+   "Tassili n'Ajjer",
+   "Wadi Rum"
+  ],
+  "answer": 0,
+  "image": "img/50-the-eye-of-the-sahara.jpg"
  }
 ]
