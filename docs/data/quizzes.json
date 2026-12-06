@@ -862,5 +862,23 @@
   ],
   "answer": 2,
   "image": "img/48-phi-phi-islands.jpg"
+ },
+ {
+  "number": 49,
+  "slug": "49-manhattan",
+  "video_id": "b_zljg6RZCE",
+  "uploaded_at": "2026-12-06T03:32:45+00:00",
+  "name": "Manhattan",
+  "country": "United States",
+  "note": "The setting of Marvel's Spider-Man (2018)",
+  "lon": -73.9654,
+  "lat": 40.7829,
+  "choices": [
+   "Manhattan",
+   "Chicago",
+   "Toronto"
+  ],
+  "answer": 0,
+  "image": "img/49-manhattan.jpg"
  }
 ]
