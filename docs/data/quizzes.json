@@ -898,5 +898,23 @@
   ],
   "answer": 0,
   "image": "img/50-the-eye-of-the-sahara.jpg"
+ },
+ {
+  "number": 51,
+  "slug": "51-barcelona",
+  "video_id": "sd0G7GawMMY",
+  "uploaded_at": "2026-12-07T03:33:02+00:00",
+  "name": "Barcelona",
+  "country": "Spain",
+  "note": "Famous for the street grid of the Eixample",
+  "lon": 2.165,
+  "lat": 41.393,
+  "choices": [
+   "Marseille",
+   "Barcelona",
+   "Valencia"
+  ],
+  "answer": 1,
+  "image": "img/51-barcelona.jpg"
  }
 ]

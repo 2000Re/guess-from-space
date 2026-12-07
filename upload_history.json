@@ -701,5 +701,20 @@
     "video_id": "DONObAJmkCI",
     "privacy": "public",
     "uploaded_at": "2026-12-06T21:31:47+00:00"
+  },
+  {
+    "number": 51,
+    "key": "barcelona",
+    "date": "2026-12-07",
+    "title": "[51] Where on Earth is this? 🌍 Satellite Quiz",
+    "answer": "Barcelona",
+    "title_style": "classic",
+    "ending": "loop_short",
+    "format": "place",
+    "category": "abc",
+    "teaser": null,
+    "video_id": "sd0G7GawMMY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T03:33:02+00:00"
   }
 ]
