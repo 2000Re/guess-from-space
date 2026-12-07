@@ -916,5 +916,23 @@
   ],
   "answer": 1,
   "image": "img/51-barcelona.jpg"
+ },
+ {
+  "number": 52,
+  "slug": "52-palmanova",
+  "video_id": "rPL0UzASV54",
+  "uploaded_at": "2026-12-07T21:34:01+00:00",
+  "name": "Palmanova",
+  "country": "Italy",
+  "note": "A star-shaped fortress town and UNESCO World Heritage Site",
+  "lon": 13.31,
+  "lat": 45.9054,
+  "choices": [
+   "Palmanova",
+   "Bourtange",
+   "Naarden"
+  ],
+  "answer": 0,
+  "image": "img/52-palmanova.jpg"
  }
 ]
