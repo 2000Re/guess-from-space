@@ -952,5 +952,23 @@
   ],
   "answer": 1,
   "image": "img/53-easter-island.jpg"
+ },
+ {
+  "number": 54,
+  "slug": "54-taal-volcano",
+  "video_id": "sWK-gud-RVw",
+  "uploaded_at": "2026-12-08T21:31:58+00:00",
+  "name": "Taal Volcano",
+  "country": "Philippines",
+  "note": "A volcano on an island in a lake",
+  "lon": 120.997,
+  "lat": 14.01,
+  "choices": [
+   "Lake Toba",
+   "Mount Pinatubo",
+   "Taal Volcano"
+  ],
+  "answer": 2,
+  "image": "img/54-taal-volcano.jpg"
  }
 ]

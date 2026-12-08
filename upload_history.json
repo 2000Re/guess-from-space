@@ -746,5 +746,21 @@
     "video_id": "-aCU7zcJAa0",
     "privacy": "public",
     "uploaded_at": "2026-12-08T03:32:46+00:00"
+  },
+  {
+    "number": 54,
+    "key": "taal-volcano",
+    "date": "2026-12-09",
+    "title": "[54] This photo is only 8 km wide. Where on Earth is it? 🛰️",
+    "answer": "Taal Volcano",
+    "title_style": "width",
+    "ending": "loop_short",
+    "format": "place",
+    "category": "plain",
+    "opening": "names",
+    "teaser": null,
+    "video_id": "sWK-gud-RVw",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T21:31:58+00:00"
   }
 ]
