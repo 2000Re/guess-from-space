@@ -731,5 +731,20 @@
     "video_id": "rPL0UzASV54",
     "privacy": "public",
     "uploaded_at": "2026-12-07T21:34:01+00:00"
+  },
+  {
+    "number": 53,
+    "key": "easter-island",
+    "date": "2026-12-08",
+    "title": "[53] Guess the place from this satellite photo 🌍",
+    "answer": "Easter Island",
+    "title_style": "photo",
+    "ending": "loop_short",
+    "format": "place",
+    "category": "abc",
+    "teaser": null,
+    "video_id": "-aCU7zcJAa0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T03:32:46+00:00"
   }
 ]

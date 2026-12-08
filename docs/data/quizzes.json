@@ -934,5 +934,23 @@
   ],
   "answer": 0,
   "image": "img/52-palmanova.jpg"
+ },
+ {
+  "number": 53,
+  "slug": "53-easter-island",
+  "video_id": "-aCU7zcJAa0",
+  "uploaded_at": "2026-12-08T03:32:46+00:00",
+  "name": "Easter Island",
+  "country": "Chile",
+  "note": "Rapa Nui National Park is a UNESCO World Heritage Site",
+  "lon": -109.432,
+  "lat": -27.183,
+  "choices": [
+   "Galápagos Islands",
+   "Easter Island",
+   "Pitcairn Island"
+  ],
+  "answer": 1,
+  "image": "img/53-easter-island.jpg"
  }
 ]
