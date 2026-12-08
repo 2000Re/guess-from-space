@@ -202,8 +202,30 @@ def vary(number, key, game=False):
     return opts[(number + sum(map(ord, key))) % len(opts)]
 
 
+# 冒頭の案(2026-12-08 のサンプル): 最初の一声で3つの地名を言い、そのあと「どれ？」と聞く。
+# 「Where on Earth is this?」のような毎回同じ問いより、具体的な地名のほうが最初の1秒で止まってもらいやすい、という仮説。
+# 最初の絵も NAMES_ZOOM 倍引いて、海岸線や街の形が見えるところから始める
+# 2026-12-08〜 今までの冒頭と交互に出して比べる: 番号を4で割った余りが2・3の回(A・B・C の回と、そうでない回に半分ずつ)。
+# 投稿記録の opening が names / plain。stats.md の「opening」の表で比べる
+NAMES_Q = ["Which one is this?", "Which one are we looking at?", "Which one is it?"]
+NAMES_ZOOM = 1.5
+NAMES_TEST = True
+
+
+def names_due(number):
+    return NAMES_TEST and number % 4 in (2, 3)
+
+
 def script(place, labels, number=1):
     game = bool(place.get("game"))
+    if place.get("_names"):
+        return {
+            "c0": f"{labels[0]}?", "c1": f"{labels[1]}?", "c2": f"Or {labels[2]}?",
+            "q": NAMES_Q[number % len(NAMES_Q)],
+            "lock": ("Comment A, B, or C before the answer!" if place.get("_abc") else vary(number, "lock")),
+            "ans": f"It's {P.spoken_name(place)}, {P.where(place)}!",
+            "outro": place.get("_teaser", {}).get("outro") or vary(number, "outro", game),
+        }
     return {
         "q": vary(number, "q", game),
         "c0": f"Is it {labels[0]}?", "c1": f"{labels[1]}?", "c2": f"Or {labels[2]}?",
@@ -237,7 +259,7 @@ def abc_due(number):
 
 def build(place, labels, correct, tts, out, stem="quiz", number=1, header=False):
     """動画を out/<stem>.mp4 に書き、(ファイル名, 長さ, frame 関数) を返す。"""
-    start_km = place["start"]
+    start_km = place["start"] * (NAMES_ZOOM if place.get("_names") else 1)
     end_km = place.get("end", P.END_KM)
 
     lines = script(place, labels, number)
@@ -245,10 +267,17 @@ def build(place, labels, correct, tts, out, stem="quiz", number=1, header=False)
     dur = {k: len(v) / N.SR for k, v in clips.items()}
     at = {"q": 0.08}
     # 間は短めに(2026-11-21 に詰めた。平均視聴割合が Wait, That Big? の 90% 台に対して 70% 台だったため)
-    at["c0"] = at["q"] + dur["q"] + 0.2
-    at["c1"] = at["c0"] + dur["c0"] + 0.15
-    at["c2"] = at["c1"] + dur["c1"] + 0.15
-    at["lock"] = at["c2"] + dur["c2"] + 0.2
+    if place.get("_names"):           # 地名から始める版: 3つの地名 → 「どれ？」
+        at["c0"] = 0.08
+        at["c1"] = at["c0"] + dur["c0"] + 0.12
+        at["c2"] = at["c1"] + dur["c1"] + 0.12
+        at["q"] = at["c2"] + dur["c2"] + 0.2
+        at["lock"] = at["q"] + dur["q"] + 0.2
+    else:
+        at["c0"] = at["q"] + dur["q"] + 0.2
+        at["c1"] = at["c0"] + dur["c0"] + 0.15
+        at["c2"] = at["c1"] + dur["c1"] + 0.15
+        at["lock"] = at["c2"] + dur["c2"] + 0.2
     reveal = at["lock"] + dur["lock"] + 1.5
     at["ans"] = reveal + 0.15
     at["outro"] = at["ans"] + dur["ans"] + 0.35
@@ -289,7 +318,7 @@ def build(place, labels, correct, tts, out, stem="quiz", number=1, header=False)
     kicker = text_layer([f"{GAME_KICKER if place.get('game') else 'GUESS FROM SPACE'} · QUIZ #{number}"],
                         font(SANS_BOLD, 30), GOLD)
     f_width = font(SANS_BOLD, 34)
-    qmain = text_layer([QUESTION], font(SANS_BOLD, 64), WHITE)
+    qmain = text_layer(["Which one is this?" if place.get("_names") else QUESTION], font(SANS_BOLD, 64), WHITE)
     qout = text_layer(["How did you do?"], font(SANS_BOLD, 64), WHITE)
     shown = [f"{'ABC'[k]}  {lb}" for k, lb in enumerate(labels)] if place.get("_abc") else labels
     pills = [pill(lb, CHOICE_W, (16, 18, 22, 220), WHITE, (255, 255, 255, 130)) for lb in shown]
@@ -660,9 +689,9 @@ def main():
     ap.add_argument("--place", help="場所を指定する(places.key の名前、例: venice、mount-fuji)")
     ap.add_argument("--tts", choices=["google", "dummy"], default="google")
     ap.add_argument("--abc", action="store_true", help="選択肢に A・B・C を付け、コメントで答えてもらう版で作る(試し)")
-    ap.add_argument("--opening", choices=["auto", "header", "plain"], default="auto",
-                    help="冒頭の見せ方。header: 上の暗い帯に問いを出す / plain: 今まで通り。"
-                         "auto: --history があれば番号を4で割った余りが1・2の回は header")
+    ap.add_argument("--opening", choices=["auto", "header", "plain", "names"], default="auto",
+                    help="冒頭の見せ方。header: 上の暗い帯に問いを出す / names: 3つの地名から言い始める / plain: 今まで通り。"
+                         "auto: --history があれば names_due の回は names")
     ap.add_argument("--seed", type=int, help="選び方・選択肢の順番の乱数の種(既定は回の番号)")
     ap.add_argument("--out", default="out")
     args = ap.parse_args()
@@ -694,6 +723,7 @@ def main():
 
     stem = f"{number:04d}-{P.key(place)}"
     header = args.opening == "header" or (args.opening == "auto" and args.history and header_due(number))
+    place["_names"] = args.opening == "names" or bool(args.opening == "auto" and args.history and names_due(number))
     place["_abc"] = args.abc or bool(args.history and abc_due(number))
     video, seconds, _ = build(place, labels, correct, N.make_tts(args.tts), out, stem, number, header=bool(header))
     print(f"{out / video}  {seconds:.1f}s  tiles: {tiles.stats}")
@@ -709,6 +739,7 @@ def main():
             "seconds": round(seconds, 2),
             "format": "game" if place.get("game") else "place",
             "category": "abc" if place.get("_abc") else ("header" if header else "plain"),   # 冒頭の帯の版か今まで通りか(stats.md で比べる。2026-11-28〜)   # stats.md で、ゲームの舞台の回とふつうの回を比べる
+            "opening": "names" if place["_names"] else "plain",   # 冒頭を地名から始めたか(2026-12-08〜)
             "teaser": teaser[0] if teaser else None,   # 予告編の回なら通常動画の番号(teaser_plan が二度出さないため)
             **({"game": place["game"]} if place.get("game") else {}),
             "site": site_fields(place, labels, correct),

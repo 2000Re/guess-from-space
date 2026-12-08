@@ -182,6 +182,7 @@ def main():
         # stats.md で比べる項目(2026-12-03〜。それまで記録に入っておらず、冒頭の帯の比較ができていなかった)
         "format": meta.get("format"),          # game(ゲームの舞台)か place か
         "category": meta.get("category"),      # header(冒頭の帯あり)か plain か
+        "opening": meta.get("opening"),        # names(3つの地名から始める)か plain か(2026-12-08〜)
         "teaser": meta.get("teaser"),
         "video_id": video_id,
         "privacy": actual_privacy,
