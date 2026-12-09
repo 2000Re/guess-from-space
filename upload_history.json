@@ -778,5 +778,21 @@
     "video_id": "sHaVDM105Jw",
     "privacy": "public",
     "uploaded_at": "2026-12-09T03:32:56+00:00"
+  },
+  {
+    "number": 56,
+    "key": "game-san-francisco",
+    "date": "2026-12-10",
+    "title": "[56] A famous game world, seen from space. Where is it? 🛰️",
+    "answer": "San Francisco",
+    "title_style": "game_world",
+    "ending": "loop_short",
+    "format": "game",
+    "category": "plain",
+    "opening": "plain",
+    "teaser": null,
+    "video_id": "7gDqLQLytkM",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T21:33:08+00:00"
   }
 ]

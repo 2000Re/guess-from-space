@@ -988,5 +988,23 @@
   ],
   "answer": 1,
   "image": "img/55-wolfe-creek-crater.jpg"
+ },
+ {
+  "number": 56,
+  "slug": "56-san-francisco",
+  "video_id": "7gDqLQLytkM",
+  "uploaded_at": "2026-12-09T21:33:08+00:00",
+  "name": "San Francisco",
+  "country": "United States",
+  "note": "The setting of Watch Dogs 2 (2016)",
+  "lon": -122.4783,
+  "lat": 37.8199,
+  "choices": [
+   "Vancouver",
+   "San Francisco",
+   "Seattle"
+  ],
+  "answer": 1,
+  "image": "img/56-san-francisco.jpg"
  }
 ]
