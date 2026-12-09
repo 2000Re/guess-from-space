@@ -762,5 +762,21 @@
     "video_id": "sWK-gud-RVw",
     "privacy": "public",
     "uploaded_at": "2026-12-08T21:31:58+00:00"
+  },
+  {
+    "number": 55,
+    "key": "wolfe-creek-crater",
+    "date": "2026-12-09",
+    "title": "[55] Seen from orbit: can you tell where this is? 🛰️",
+    "answer": "Wolfe Creek Crater",
+    "title_style": "orbit",
+    "ending": "loop_short",
+    "format": "place",
+    "category": "abc",
+    "opening": "names",
+    "teaser": null,
+    "video_id": "sHaVDM105Jw",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T03:32:56+00:00"
   }
 ]

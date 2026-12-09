@@ -970,5 +970,23 @@
   ],
   "answer": 2,
   "image": "img/54-taal-volcano.jpg"
+ },
+ {
+  "number": 55,
+  "slug": "55-wolfe-creek-crater",
+  "video_id": "sHaVDM105Jw",
+  "uploaded_at": "2026-12-09T03:32:56+00:00",
+  "name": "Wolfe Creek Crater",
+  "country": "Australia",
+  "note": "A meteorite impact crater in the outback",
+  "lon": 127.7937,
+  "lat": -19.1717,
+  "choices": [
+   "Tenoumer Crater",
+   "Wolfe Creek Crater",
+   "Meteor Crater"
+  ],
+  "answer": 1,
+  "image": "img/55-wolfe-creek-crater.jpg"
  }
 ]
