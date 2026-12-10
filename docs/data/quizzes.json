@@ -1006,5 +1006,23 @@
   ],
   "answer": 1,
   "image": "img/56-san-francisco.jpg"
+ },
+ {
+  "number": 57,
+  "slug": "57-niagara-falls",
+  "video_id": "hMprUyQQ658",
+  "uploaded_at": "2026-12-10T03:32:29+00:00",
+  "name": "Niagara Falls",
+  "country": "Canada / United States",
+  "note": "Three waterfalls on the Niagara River",
+  "lon": -79.0756,
+  "lat": 43.0772,
+  "choices": [
+   "Iguazu Falls",
+   "Victoria Falls",
+   "Niagara Falls"
+  ],
+  "answer": 2,
+  "image": "img/57-niagara-falls.jpg"
  }
 ]
