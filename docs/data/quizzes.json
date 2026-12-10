@@ -1024,5 +1024,23 @@
   ],
   "answer": 2,
   "image": "img/57-niagara-falls.jpg"
+ },
+ {
+  "number": 58,
+  "slug": "58-wineglass-bay",
+  "video_id": "HGuF8AmgnR0",
+  "uploaded_at": "2026-12-10T21:32:16+00:00",
+  "name": "Wineglass Bay",
+  "country": "Australia",
+  "note": "A curved bay in Freycinet National Park",
+  "lon": 148.296,
+  "lat": -42.167,
+  "choices": [
+   "Whitehaven Beach",
+   "Wineglass Bay",
+   "Jervis Bay"
+  ],
+  "answer": 1,
+  "image": "img/58-wineglass-bay.jpg"
  }
 ]
