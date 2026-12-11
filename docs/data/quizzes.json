@@ -1042,5 +1042,23 @@
   ],
   "answer": 1,
   "image": "img/58-wineglass-bay.jpg"
+ },
+ {
+  "number": 59,
+  "slug": "59-diamond-head",
+  "video_id": "mlxPH59TEbM",
+  "uploaded_at": "2026-12-11T03:32:00+00:00",
+  "name": "Diamond Head",
+  "country": "United States",
+  "note": "A volcanic crater next to Waikiki",
+  "lon": -157.8049,
+  "lat": 21.262,
+  "choices": [
+   "Haleakalā",
+   "Molokini",
+   "Diamond Head"
+  ],
+  "answer": 2,
+  "image": "img/59-diamond-head.jpg"
  }
 ]
