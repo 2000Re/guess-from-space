@@ -1060,5 +1060,23 @@
   ],
   "answer": 2,
   "image": "img/59-diamond-head.jpg"
+ },
+ {
+  "number": 60,
+  "slug": "60-istanbul",
+  "video_id": "UqQZk_ZZhaw",
+  "uploaded_at": "2026-12-11T21:32:42+00:00",
+  "name": "Istanbul",
+  "country": "Turkey",
+  "note": "Its historic areas are a UNESCO World Heritage Site",
+  "lon": 28.9784,
+  "lat": 41.0082,
+  "choices": [
+   "Naples",
+   "Istanbul",
+   "Lisbon"
+  ],
+  "answer": 1,
+  "image": "img/60-istanbul.jpg"
  }
 ]
