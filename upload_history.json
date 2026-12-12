@@ -858,5 +858,21 @@
     "video_id": "UqQZk_ZZhaw",
     "privacy": "public",
     "uploaded_at": "2026-12-11T21:32:42+00:00"
+  },
+  {
+    "number": 61,
+    "key": "ngorongoro-crater",
+    "date": "2026-12-12",
+    "title": "[61] Where on Earth is this? 🌍 Satellite Quiz",
+    "answer": "Ngorongoro Crater",
+    "title_style": "classic",
+    "ending": "loop_short",
+    "format": "place",
+    "category": "abc",
+    "opening": "plain",
+    "teaser": null,
+    "video_id": "h3eDPGGGQjg",
+    "privacy": "public",
+    "uploaded_at": "2026-12-12T03:32:49+00:00"
   }
 ]

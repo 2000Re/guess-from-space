@@ -1078,5 +1078,23 @@
   ],
   "answer": 1,
   "image": "img/60-istanbul.jpg"
+ },
+ {
+  "number": 61,
+  "slug": "61-ngorongoro-crater",
+  "video_id": "h3eDPGGGQjg",
+  "uploaded_at": "2026-12-12T03:32:49+00:00",
+  "name": "Ngorongoro Crater",
+  "country": "Tanzania",
+  "note": "A UNESCO World Heritage Site",
+  "lon": 35.588,
+  "lat": -3.18,
+  "choices": [
+   "Masai Mara",
+   "Amboseli",
+   "Ngorongoro Crater"
+  ],
+  "answer": 2,
+  "image": "img/61-ngorongoro-crater.jpg"
  }
 ]
